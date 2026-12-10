@@ -1879,8 +1879,8 @@ async def MaiiiinE():
     global bot_uid, ToKen, region
 
     # ─── আপনার গেস্ট UID এবং পাসওয়ার্ড এখানে বসান ───
-    Uid = '8526365303'
-    Pw  = '982F011336313F77D33B8B6C53C50054F2447EC1A192D4ACC542358B3949AF43'
+    Uid = '5910784585'
+    Pw  = '47339E0CC35BAEA58A570CA360615ECA3542F7DCDD24025BA7AEC21C2CCBAC23'
     REGION_PREF = "BD"
 
     print_banner()
